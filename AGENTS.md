@@ -8,6 +8,10 @@ Single-file personal Emacs config. No build, test, or CI — it's an editor conf
 - **`init.el`** is generated and must **never** be edited directly. Any change belongs in `init.org`, then tangle.
 - Blocks marked `:tangle no` are instructions-only; they are intentionally excluded from the generated `init.el`.
 
+## Agent working directory
+
+Never leave the project working directory when using any tools (shell, file edits, glob, grep, etc.). All operations must stay within the repository root — this includes generated scripts, automation actions (shell commands, code actions), and background processes. Never `cd` to another directory, never reference paths outside the repo, and never use relative or absolute paths that escape the worktree.
+
 ## How to change something
 
 1. **Document first.** Before editing any source block, add documentation or adopt existing documentation that explains what the block does, why it exists, and how it fits into the surrounding configuration.
