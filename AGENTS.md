@@ -10,9 +10,10 @@ Single-file personal Emacs config. No build, test, or CI — it's an editor conf
 
 ## How to change something
 
-1. Edit `init.org` — add or modify the `emacs-lisp` code block.
-2. In Emacs with Org mode: `M-x org-babel-tangle` to regenerate `init.el`.
-3. Restart Emacs or evaluate the relevant buffer.
+1. **Document first.** Before editing any source block, add documentation or adopt existing documentation that explains what the block does, why it exists, and how it fits into the surrounding configuration.
+2. Edit `init.org` — add or modify the `emacs-lisp` code block.
+3. In Emacs with Org mode: `M-x org-babel-tangle` to regenerate `init.el`.
+4. Restart Emacs or evaluate the relevant buffer.
 
 ## Setup gotchas
 
