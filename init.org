@@ -521,3 +521,11 @@ Enable [[https://github.com/emacs-lsp/lsp-ivy][LSP Ivy integration]], to have lo
 
 *** Lua
 [[https://emacs-lsp.github.io/lsp-mode/page/lsp-lua-language-server/][Lua LSP support]] requires an installation of https://github.com/LuaLS/lua-language-server, which is done by registering the ~lsp~ command to the [[* Use Lua-mode][Lua-mode]] in a hook.
+
+* Use Agent Client Protocol (ACP)
+To connect to different agents, like [[https://opencode.ai][OpenCode]], use the [[https://agentclientprotocol.com][Agent Client Protocol (ACP)]] with [[https://github.com/xenodium/agent-shell][Emacs Agent Shell]]:
+#+begin_src emacs-lisp
+  (use-package agent-shell)
+#+end_src
+
+*Note*: The keyword [[https://www.gnu.org/software/emacs/manual/html_node/use-package/use_002dpackage_002densure_002dsystem_002dpackage.html][ensure-system-package]] is not yet available. Since system wide tools like OpenCode should be installed somewhere else, it is not used here.
