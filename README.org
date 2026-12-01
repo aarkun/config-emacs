@@ -1,3 +1,4 @@
+# -*- eval: (flyspell-prog-mode) -*-
 :PROPERTIES:
 :header-args: :results silent
 :END:
