@@ -524,8 +524,11 @@ Enable [[https://github.com/emacs-lsp/lsp-ivy][LSP Ivy integration]], to have lo
 
 * Use Agent Client Protocol (ACP)
 To connect to different agents, like [[https://opencode.ai][OpenCode]], use the [[https://agentclientprotocol.com][Agent Client Protocol (ACP)]] with [[https://github.com/xenodium/agent-shell][Emacs Agent Shell]]:
+
+The following configuration selects [[https://opencode.ai][OpenCode]] as the preselected agent,  when executing ~M-x agent-shell~:
 #+begin_src emacs-lisp
-  (use-package agent-shell)
+  (use-package agent-shell
+    :custom (agent-shell-preferred-agent-config '(preselect . opencode)))
 #+end_src
 
 *Note*: The keyword [[https://www.gnu.org/software/emacs/manual/html_node/use-package/use_002dpackage_002densure_002dsystem_002dpackage.html][ensure-system-package]] is not yet available. Since system wide tools like OpenCode should be installed somewhere else, it is not used here.

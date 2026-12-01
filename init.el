@@ -146,4 +146,5 @@
 (use-package lsp-ivy
   :commands lsp-ivy-workspace-symbol)
 (use-package lsp-java)
-(use-package agent-shell)
+(use-package agent-shell
+  :custom (agent-shell-preferred-agent-config '(preselect . opencode)))
