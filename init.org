@@ -509,12 +509,12 @@ Enable [[https://github.com/emacs-lsp/lsp-ivy][LSP Ivy integration]], to have lo
 *Note*: [[https://www.shellcheck.net/][ShellCheck]] should be installed before as a dependency.
 
 *** Java
-[[https://emacs-lsp.github.io/lsp-java/][Java LSP support]] requires an installation of https://projects.eclipse.org/projects/eclipse.jdt.ls, which is done by installing the package lsp-java.
-
-*Note*: A JDK 17 and Maven is required and must be installed before, so that the command ~mvn --version~ can be executed!
+[[https://emacs-lsp.github.io/lsp-java/][Java LSP support]] requires an installation of https://projects.eclipse.org/projects/eclipse.jdt.ls, which is done by installing the package lsp-java:
 #+begin_src emacs-lisp
   (use-package lsp-java)
 #+end_src
+
+*Note*: A JDK 17 and Maven is required and must be installed before, so that the command ~mvn --version~ can be executed!
 
 *** YAML
 [[https://emacs-lsp.github.io/lsp-mode/page/lsp-yaml/][YAML LSP support]] requires an installation of https://github.com/redhat-developer/yaml-language-server, which is done by registering the ~lsp~ command to the ~yaml-mode~ in a hook.
